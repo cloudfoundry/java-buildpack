@@ -320,13 +320,13 @@ dependencies:
   source: https://repo1.maven.org/maven2/com/datadoghq/dd-java-agent/1.69.1/dd-java-agent-1.69.1.jar
   source_sha256: ''
 - name: elastic-apm-agent
-  version: 1.57.1
-  uri: https://buildpacks.cloudfoundry.org/dependencies/elastic-apm-agent/elastic-apm-agent_1.57.1_linux_noarch_any-stack_5f8a297e.jar
-  sha256: 5f8a297e015fc4e225a35f6f65f4ec46d716bbabb0b33c780e9173db621deb93
+  version: 1.57.2
+  uri: https://buildpacks.cloudfoundry.org/dependencies/elastic-apm-agent/elastic-apm-agent_1.57.2_linux_noarch_any-stack_3ecdfc28.jar
+  sha256: 3ecdfc2879ae0938ea601f6e503d4caa7127f985920b558a967269c6b7e15213
   cf_stacks:
   - cflinuxfs4
   - cflinuxfs5
-  source: https://repo1.maven.org/maven2/co/elastic/apm/elastic-apm-agent/1.57.1/elastic-apm-agent-1.57.1.jar
+  source: https://repo1.maven.org/maven2/co/elastic/apm/elastic-apm-agent/1.57.2/elastic-apm-agent-1.57.2.jar
   source_sha256: ''
 - name: elastic-otel-javaagent
   version: 1.14.0
