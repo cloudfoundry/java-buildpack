@@ -302,13 +302,13 @@ dependencies:
   source: https://github.com/cloudfoundry/java-buildpack-security-provider/releases/download/v1.22.0/java-buildpack-container-security-provider-1.22.0.jar
   source_sha256: '0584b5b4a93d146213996c2970ee86b49fede1c3ce94bcc446d3746e32972a31'
 - name: contrast-security
-  version: 6.38.0
-  uri: https://buildpacks.cloudfoundry.org/dependencies/contrast-security/contrast-security_6.38.0_linux_noarch_any-stack_6559cc28.jar
-  sha256: 6559cc283c310b8bacd6f018bae991edb9b0baa1654aa69b4e7cd581cecb3d14
+  version: 6.39.0
+  uri: https://buildpacks.cloudfoundry.org/dependencies/contrast-security/contrast-security_6.39.0_linux_noarch_any-stack_6496dede.jar
+  sha256: 6496dedef99ce7bcbc9c69b9d408b9f9d684248313f0ac4e1ea5e813b71ea3d6
   cf_stacks:
   - cflinuxfs4
   - cflinuxfs5
-  source: https://repo1.maven.org/maven2/com/contrastsecurity/contrast-agent/6.38.0/contrast-agent-6.38.0.jar
+  source: https://repo1.maven.org/maven2/com/contrastsecurity/contrast-agent/6.39.0/contrast-agent-6.39.0.jar
   source_sha256: ''
 - name: datadog-javaagent
   version: 1.69.1
