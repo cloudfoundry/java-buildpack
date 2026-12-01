@@ -365,13 +365,13 @@ dependencies:
   source: https://repo1.maven.org/maven2/org/jacoco/jacoco/0.8.16/jacoco-0.8.16.zip
   source_sha256: ''
 - name: java-cfenv
-  version: 3.5.3
-  uri: https://buildpacks.cloudfoundry.org/dependencies/java-cfenv/java-cfenv_3.5.3_linux_noarch_any-stack_d78161fa.jar
-  sha256: d78161fac0ebe06056c560a424f728c248d3a6a2c59a78c26b7d1cea46a72dde
+  version: 3.5.4
+  uri: https://buildpacks.cloudfoundry.org/dependencies/java-cfenv/java-cfenv_3.5.4_linux_noarch_any-stack_d5b9c4d3.jar
+  sha256: d5b9c4d32fa5aad000162713db61e0989a29da833d56204433e6bef281edb5f8
   cf_stacks:
   - cflinuxfs4
   - cflinuxfs5
-  source: https://repo1.maven.org/maven2/io/pivotal/cfenv/java-cfenv-all/3.5.3/java-cfenv-all-3.5.3.jar
+  source: https://repo1.maven.org/maven2/io/pivotal/cfenv/java-cfenv-all/3.5.4/java-cfenv-all-3.5.4.jar
   source_sha256: ''
 - name: java-cfenv
   version: 4.0.2
