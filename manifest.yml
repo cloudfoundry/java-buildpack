@@ -406,14 +406,14 @@ dependencies:
   source: https://download-gcdn.ej-technologies.com/jprofiler/jprofiler_linux_16_3_1.tar.gz
   source_sha256: 7802cd82e7e9db1854fb72a7ce47d3620431c76a4fac1402a020186e7ae497b7
 - name: jrebel
-  version: 2026.4.1
-  uri: https://buildpacks.cloudfoundry.org/dependencies/jrebel/jrebel_2026.4.1_linux_noarch_any-stack_7746f38f.zip
-  sha256: 7746f38f4f4bacf11bb7654673df2f8ea01d8a994b04eb366b2752b6252bcccf
+  version: 2026.4.2
+  uri: https://buildpacks.cloudfoundry.org/dependencies/jrebel/jrebel_2026.4.2_linux_noarch_any-stack_445c2a0b.zip
+  sha256: 445c2a0b2d6658dcc064f9ed2f06f3fbc9749b176cb45a6c33bbddf39ba64f0e
   cf_stacks:
   - cflinuxfs4
   - cflinuxfs5
-  source: https://dl.zeroturnaround.com/jrebel/releases/jrebel-2026.4.1-nosetup.zip
-  source_sha256: 7746f38f4f4bacf11bb7654673df2f8ea01d8a994b04eb366b2752b6252bcccf
+  source: https://dl.zeroturnaround.com/jrebel/releases/jrebel-2026.4.2-nosetup.zip
+  source_sha256: 445c2a0b2d6658dcc064f9ed2f06f3fbc9749b176cb45a6c33bbddf39ba64f0e
 - name: jvmkill
   version: 1.17.0
   uri: https://java-buildpack.cloudfoundry.org/jvmkill/jammy/x86_64/jvmkill-1.17.0-RELEASE.so
