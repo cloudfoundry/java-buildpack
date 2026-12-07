@@ -461,14 +461,14 @@ dependencies:
   - cflinuxfs4
   - cflinuxfs5
 - name: newrelic
-  version: 9.5.0
-  uri: https://buildpacks.cloudfoundry.org/dependencies/newrelic/newrelic_9.5.0_linux_noarch_any-stack_41158728.zip
-  sha256: 411587286dbb83b06fcdd042ad1c9c1818655831366717aef3611962ea2c1b73
+  version: 9.6.0
+  uri: https://buildpacks.cloudfoundry.org/dependencies/newrelic/newrelic_9.6.0_linux_noarch_any-stack_979c3f10.zip
+  sha256: 979c3f10ebe6770635c10358802d3c175a8168c64e98182d8c170608865e2d54
   cf_stacks:
   - cflinuxfs4
   - cflinuxfs5
-  source: https://download.newrelic.com/newrelic/java-agent/newrelic-agent/9.5.0/newrelic-agent-9.5.0.jar
-  source_sha256: 411587286dbb83b06fcdd042ad1c9c1818655831366717aef3611962ea2c1b73
+  source: https://download.newrelic.com/newrelic/java-agent/newrelic-agent/9.6.0/newrelic-java-9.6.0.zip
+  source_sha256: 979c3f10ebe6770635c10358802d3c175a8168c64e98182d8c170608865e2d54
 - name: open-telemetry-javaagent
   version: 2.34.0
   uri: https://buildpacks.cloudfoundry.org/dependencies/open-telemetry-javaagent/open-telemetry-javaagent_2.34.0_linux_noarch_any-stack_da44154c.jar
