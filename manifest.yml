@@ -302,13 +302,13 @@ dependencies:
   source: https://github.com/cloudfoundry/java-buildpack-security-provider/releases/download/v1.22.0/java-buildpack-container-security-provider-1.22.0.jar
   source_sha256: '0584b5b4a93d146213996c2970ee86b49fede1c3ce94bcc446d3746e32972a31'
 - name: contrast-security
-  version: 6.38.0
-  uri: https://buildpacks.cloudfoundry.org/dependencies/contrast-security/contrast-security_6.38.0_linux_noarch_any-stack_6559cc28.jar
-  sha256: 6559cc283c310b8bacd6f018bae991edb9b0baa1654aa69b4e7cd581cecb3d14
+  version: 6.39.0
+  uri: https://buildpacks.cloudfoundry.org/dependencies/contrast-security/contrast-security_6.39.0_linux_noarch_any-stack_6496dede.jar
+  sha256: 6496dedef99ce7bcbc9c69b9d408b9f9d684248313f0ac4e1ea5e813b71ea3d6
   cf_stacks:
   - cflinuxfs4
   - cflinuxfs5
-  source: https://repo1.maven.org/maven2/com/contrastsecurity/contrast-agent/6.38.0/contrast-agent-6.38.0.jar
+  source: https://repo1.maven.org/maven2/com/contrastsecurity/contrast-agent/6.39.0/contrast-agent-6.39.0.jar
   source_sha256: ''
 - name: datadog-javaagent
   version: 1.69.1
@@ -320,13 +320,13 @@ dependencies:
   source: https://repo1.maven.org/maven2/com/datadoghq/dd-java-agent/1.69.1/dd-java-agent-1.69.1.jar
   source_sha256: ''
 - name: elastic-apm-agent
-  version: 1.57.1
-  uri: https://buildpacks.cloudfoundry.org/dependencies/elastic-apm-agent/elastic-apm-agent_1.57.1_linux_noarch_any-stack_5f8a297e.jar
-  sha256: 5f8a297e015fc4e225a35f6f65f4ec46d716bbabb0b33c780e9173db621deb93
+  version: 1.57.2
+  uri: https://buildpacks.cloudfoundry.org/dependencies/elastic-apm-agent/elastic-apm-agent_1.57.2_linux_noarch_any-stack_3ecdfc28.jar
+  sha256: 3ecdfc2879ae0938ea601f6e503d4caa7127f985920b558a967269c6b7e15213
   cf_stacks:
   - cflinuxfs4
   - cflinuxfs5
-  source: https://repo1.maven.org/maven2/co/elastic/apm/elastic-apm-agent/1.57.1/elastic-apm-agent-1.57.1.jar
+  source: https://repo1.maven.org/maven2/co/elastic/apm/elastic-apm-agent/1.57.2/elastic-apm-agent-1.57.2.jar
   source_sha256: ''
 - name: elastic-otel-javaagent
   version: 1.14.0
@@ -338,12 +338,14 @@ dependencies:
   source: https://repo1.maven.org/maven2/co/elastic/otel/elastic-otel-javaagent/1.14.0/elastic-otel-javaagent-1.14.0.jar
   source_sha256: ''
 - name: google-stackdriver-profiler
-  version: 0.4.0
-  uri: https://storage.googleapis.com/cloud-profiler/java/latest/profiler_java_agent.tar.gz
+  version: 0.5.0
+  uri: https://buildpacks.cloudfoundry.org/dependencies/google-stackdriver-profiler/google-stackdriver-profiler_0.5.0_linux_noarch_any-stack_bd443833.tgz
   sha256: bd44383322b51b4ddd45233306d318a4f89afa69d5461c412f06ccbb6e11f835
   cf_stacks:
   - cflinuxfs4
   - cflinuxfs5
+  source: https://github.com/GoogleCloudPlatform/cloud-profiler-java/releases/download/v0.5.0/profiler_java_agent.tar.gz
+  source_sha256: bd44383322b51b4ddd45233306d318a4f89afa69d5461c412f06ccbb6e11f835
 - name: groovy
   version: 4.0.33
   uri: https://buildpacks.cloudfoundry.org/dependencies/groovy/groovy_4.0.33_linux_noarch_any-stack_395a69a8.zip
@@ -363,22 +365,22 @@ dependencies:
   source: https://repo1.maven.org/maven2/org/jacoco/jacoco/0.8.16/jacoco-0.8.16.zip
   source_sha256: ''
 - name: java-cfenv
-  version: 3.5.3
-  uri: https://buildpacks.cloudfoundry.org/dependencies/java-cfenv/java-cfenv_3.5.3_linux_noarch_any-stack_d78161fa.jar
-  sha256: d78161fac0ebe06056c560a424f728c248d3a6a2c59a78c26b7d1cea46a72dde
+  version: 3.5.4
+  uri: https://buildpacks.cloudfoundry.org/dependencies/java-cfenv/java-cfenv_3.5.4_linux_noarch_any-stack_d5b9c4d3.jar
+  sha256: d5b9c4d32fa5aad000162713db61e0989a29da833d56204433e6bef281edb5f8
   cf_stacks:
   - cflinuxfs4
   - cflinuxfs5
-  source: https://repo1.maven.org/maven2/io/pivotal/cfenv/java-cfenv-all/3.5.3/java-cfenv-all-3.5.3.jar
+  source: https://repo1.maven.org/maven2/io/pivotal/cfenv/java-cfenv-all/3.5.4/java-cfenv-all-3.5.4.jar
   source_sha256: ''
 - name: java-cfenv
-  version: 4.0.2
-  uri: https://buildpacks.cloudfoundry.org/dependencies/java-cfenv/java-cfenv_4.0.2_linux_noarch_any-stack_349fc91f.jar
-  sha256: 349fc91f08a3db2d89b343b9f683b40e9bc0f30b8780f2cc5a51bd3e27759493
+  version: 4.0.3
+  uri: https://buildpacks.cloudfoundry.org/dependencies/java-cfenv/java-cfenv_4.0.3_linux_noarch_any-stack_ebaaafd5.jar
+  sha256: ebaaafd59171555105705e491c1e41bb49cfb666e8603a8038d3a7c3f3713a5c
   cf_stacks:
   - cflinuxfs4
   - cflinuxfs5
-  source: https://repo1.maven.org/maven2/io/pivotal/cfenv/java-cfenv-all/4.0.2/java-cfenv-all-4.0.2.jar
+  source: https://repo1.maven.org/maven2/io/pivotal/cfenv/java-cfenv-all/4.0.3/java-cfenv-all-4.0.3.jar
   source_sha256: ''
 - name: java-memory-assistant
   version: 0.5.0
@@ -404,14 +406,14 @@ dependencies:
   source: https://download-gcdn.ej-technologies.com/jprofiler/jprofiler_linux_16_3_1.tar.gz
   source_sha256: 7802cd82e7e9db1854fb72a7ce47d3620431c76a4fac1402a020186e7ae497b7
 - name: jrebel
-  version: 2026.4.1
-  uri: https://buildpacks.cloudfoundry.org/dependencies/jrebel/jrebel_2026.4.1_linux_noarch_any-stack_7746f38f.zip
-  sha256: 7746f38f4f4bacf11bb7654673df2f8ea01d8a994b04eb366b2752b6252bcccf
+  version: 2026.4.2
+  uri: https://buildpacks.cloudfoundry.org/dependencies/jrebel/jrebel_2026.4.2_linux_noarch_any-stack_445c2a0b.zip
+  sha256: 445c2a0b2d6658dcc064f9ed2f06f3fbc9749b176cb45a6c33bbddf39ba64f0e
   cf_stacks:
   - cflinuxfs4
   - cflinuxfs5
-  source: https://dl.zeroturnaround.com/jrebel/releases/jrebel-2026.4.1-nosetup.zip
-  source_sha256: 7746f38f4f4bacf11bb7654673df2f8ea01d8a994b04eb366b2752b6252bcccf
+  source: https://dl.zeroturnaround.com/jrebel/releases/jrebel-2026.4.2-nosetup.zip
+  source_sha256: 445c2a0b2d6658dcc064f9ed2f06f3fbc9749b176cb45a6c33bbddf39ba64f0e
 - name: jvmkill
   version: 1.17.0
   uri: https://java-buildpack.cloudfoundry.org/jvmkill/jammy/x86_64/jvmkill-1.17.0-RELEASE.so
@@ -438,19 +440,14 @@ dependencies:
   source: https://repo1.maven.org/maven2/org/mariadb/jdbc/mariadb-java-client/3.5.11/mariadb-java-client-3.5.11.jar
   source_sha256: ''
 - name: memory-calculator
-  version: 4.1.0
-  uri: https://github.com/cloudfoundry/java-buildpack-memory-calculator/releases/download/v4.1.0/memory-calculator-4.1.0.tgz
-  sha256: 0ba6fa26b32e4b906ab460a7cdb70ebded95ea353fdda93bd7f5792300b9cd43
+  version: 4.3.0
+  uri: https://buildpacks.cloudfoundry.org/dependencies/memory-calculator/memory-calculator_4.3.0_linux_x64_any-stack_c220b7e2.tgz
+  sha256: c220b7e2fd1abafd90822b100bd180111670e4f8707a92ecf35520c0be547f74
   cf_stacks:
   - cflinuxfs4
   - cflinuxfs5
-- name: memory-calculator
-  version: 4.2.0
-  uri: https://java-buildpack.cloudfoundry.org/memory-calculator/jammy/x86_64/memory-calculator-4.2.0.tgz
-  sha256: a0689a655312fc4d1b71673d3edbfde61c4db48801e9d35fe3f31ecd49783d47
-  cf_stacks:
-  - cflinuxfs4
-  - cflinuxfs5
+  source: https://github.com/cloudfoundry/java-buildpack-memory-calculator/releases/download/v4.3.0/memory-calculator-4.3.0-linux-amd64.tgz
+  source_sha256: c220b7e2fd1abafd90822b100bd180111670e4f8707a92ecf35520c0be547f74
 - name: metric-writer
   version: 3.5.0
   uri: https://java-buildpack.cloudfoundry.org/metric-writer/metric-writer-3.5.0-RELEASE.jar
@@ -459,14 +456,14 @@ dependencies:
   - cflinuxfs4
   - cflinuxfs5
 - name: newrelic
-  version: 9.5.0
-  uri: https://buildpacks.cloudfoundry.org/dependencies/newrelic/newrelic_9.5.0_linux_noarch_any-stack_41158728.zip
-  sha256: 411587286dbb83b06fcdd042ad1c9c1818655831366717aef3611962ea2c1b73
+  version: 9.6.0
+  uri: https://buildpacks.cloudfoundry.org/dependencies/newrelic/newrelic_9.6.0_linux_noarch_any-stack_979c3f10.zip
+  sha256: 979c3f10ebe6770635c10358802d3c175a8168c64e98182d8c170608865e2d54
   cf_stacks:
   - cflinuxfs4
   - cflinuxfs5
-  source: https://download.newrelic.com/newrelic/java-agent/newrelic-agent/9.5.0/newrelic-agent-9.5.0.jar
-  source_sha256: 411587286dbb83b06fcdd042ad1c9c1818655831366717aef3611962ea2c1b73
+  source: https://download.newrelic.com/newrelic/java-agent/newrelic-agent/9.6.0/newrelic-java-9.6.0.zip
+  source_sha256: 979c3f10ebe6770635c10358802d3c175a8168c64e98182d8c170608865e2d54
 - name: open-telemetry-javaagent
   version: 2.34.0
   uri: https://buildpacks.cloudfoundry.org/dependencies/open-telemetry-javaagent/open-telemetry-javaagent_2.34.0_linux_noarch_any-stack_da44154c.jar
