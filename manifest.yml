@@ -600,13 +600,13 @@ dependencies:
   source: https://archive.apache.org/dist/tomcat/tomcat-10/v10.1.62/bin/apache-tomcat-10.1.62.tar.gz
   source_sha256: ''
 - name: tomcat
-  version: 11.0.29
-  uri: https://buildpacks.cloudfoundry.org/dependencies/tomcat/tomcat_11.0.29_linux_noarch_any-stack_227dd22b.tgz
-  sha256: 227dd22bb67bcc49431ce4f53cce230ee65859bf501daada293c794a9c9e72f3
+  version: 11.0.30
+  uri: https://buildpacks.cloudfoundry.org/dependencies/tomcat/tomcat_11.0.30_linux_noarch_any-stack_254ffe90.tgz
+  sha256: 254ffe90fbf244eab5190ba33536c08045aed4165c518dd25fd85eb71af6d486
   cf_stacks:
   - cflinuxfs4
   - cflinuxfs5
-  source: https://archive.apache.org/dist/tomcat/tomcat-11/v11.0.29/bin/apache-tomcat-11.0.29.tar.gz
+  source: https://archive.apache.org/dist/tomcat/tomcat-11/v11.0.30/bin/apache-tomcat-11.0.30.tar.gz
   source_sha256: ''
 - name: tomcat-access-logging-support
   version: 3.4.0
