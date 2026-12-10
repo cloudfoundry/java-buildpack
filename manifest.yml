@@ -591,13 +591,13 @@ dependencies:
   source: https://archive.apache.org/dist/tomcat/tomcat-9/v9.0.125/bin/apache-tomcat-9.0.125.tar.gz
   source_sha256: ''
 - name: tomcat
-  version: 10.1.62
-  uri: https://buildpacks.cloudfoundry.org/dependencies/tomcat/tomcat_10.1.62_linux_noarch_any-stack_c5975715.tgz
-  sha256: c5975715d22c909ebef0934669623c404414f66f35a4045cd00bb6f99e456ecf
+  version: 10.1.63
+  uri: https://buildpacks.cloudfoundry.org/dependencies/tomcat/tomcat_10.1.63_linux_noarch_any-stack_3672298a.tgz
+  sha256: 3672298a13a4ae32ea0608cf90a570e1ee1b7301395af088178dc5c91383d72a
   cf_stacks:
   - cflinuxfs4
   - cflinuxfs5
-  source: https://archive.apache.org/dist/tomcat/tomcat-10/v10.1.62/bin/apache-tomcat-10.1.62.tar.gz
+  source: https://archive.apache.org/dist/tomcat/tomcat-10/v10.1.63/bin/apache-tomcat-10.1.63.tar.gz
   source_sha256: ''
 - name: tomcat
   version: 11.0.30
