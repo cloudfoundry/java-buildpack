@@ -555,14 +555,14 @@ dependencies:
   source: https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.5.1/sapmachine-jre-25.0.5.1_linux-x64_bin.tar.gz
   source_sha256: 7ccb72aaa1f43136f2c1c69f9e74af2a7e9d10a7dc81955a95c9920b18d8395f
 - name: sealights-agent
-  version: 4.0.2844
-  uri: https://buildpacks.cloudfoundry.org/dependencies/sealights-agent/sealights-agent_4.0.2844_linux_noarch_any-stack_7a380b55.zip
-  sha256: 7a380b55a9735a72d8488afc907b108939e11d5ff3e128b9224e51ff1d16ae0d
+  version: 4.0.2854
+  uri: https://buildpacks.cloudfoundry.org/dependencies/sealights-agent/sealights-agent_4.0.2854_linux_noarch_any-stack_4dd28603.zip
+  sha256: 4dd2860345defeb0b0b6899ea2c8f691483128ef52b613c052425d13dcb939d8
   cf_stacks:
   - cflinuxfs4
   - cflinuxfs5
-  source: https://agents.sealights.co/sealights-java/sealights-java-4.0.2844.zip
-  source_sha256: 7a380b55a9735a72d8488afc907b108939e11d5ff3e128b9224e51ff1d16ae0d
+  source: https://agents.sealights.co/sealights-java/sealights-java-4.0.2854.zip
+  source_sha256: 4dd2860345defeb0b0b6899ea2c8f691483128ef52b613c052425d13dcb939d8
 - name: skywalking-agent
   version: 9.6.0
   uri: https://buildpacks.cloudfoundry.org/dependencies/skywalking-agent/skywalking-agent_9.6.0_linux_noarch_any-stack_e17d512d.tgz
